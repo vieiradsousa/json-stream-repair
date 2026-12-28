@@ -1,0 +1,6 @@
+json-stream-repair
+
+The test resources in json-stream-repair-core/src/test/resources/jsontestsuite are the files of the
+directory test_parsing of JSONTestSuite (https://github.com/nst/JSONTestSuite), unmodified.
+Copyright (c) 2016 Nicolas Seriot, MIT License; the licence text is in that directory. These files
+are used by the tests only and are not part of the built jars.
