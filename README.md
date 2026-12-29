@@ -16,14 +16,7 @@ It needs Java 17 or newer. The full build and all tests pass on JDK 17 and 21.
 
 ## Install
 
-The library is not on Maven Central yet. Build it with
-JDK 17 or 21 and Maven:
-
-```sh
-mvn install
-```
-
-Then depend on the module you need. The Jackson adapters bring in the core.
+From Maven Central. Depend on the module you need. The Jackson adapters bring in the core.
 
 ```xml
 <dependency>
@@ -38,6 +31,8 @@ Then depend on the module you need. The Jackson adapters bring in the core.
 | `json-stream-repair-core` | `jsonstream` | |
 | `json-stream-repair-jackson2` | `jsonstream.jackson2` | Jackson 2.21.10 |
 | `json-stream-repair-jackson3` | `jsonstream.jackson3` | Jackson 3.3.1 |
+
+To build from source, run `mvn install` with JDK 17 or 21.
 
 ## Quick start
 
